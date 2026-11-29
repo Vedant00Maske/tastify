@@ -9,7 +9,7 @@ pytest-cov==7.1.0
 # Linting, formatting and type checking
 celery-types==0.26.0
 mypy==2.4.1
-ruff==0.17.5
+ruff==0.17.6
 
 # Security and git hooks
 pip-audit==2.10.1
